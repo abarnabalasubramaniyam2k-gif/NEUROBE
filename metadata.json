@@ -1,0 +1,6 @@
+{
+  "name": "NEUROBE — Neural Outcome Based Education System",
+  "description": "Enterprise AI-assisted Outcome Based Education academic platform prototype featuring 5 role personas, CO-PO articulation matrix, Bloom's question blueprints, OCR marks extraction review, and attainment analytics for Vetri Institute of Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
